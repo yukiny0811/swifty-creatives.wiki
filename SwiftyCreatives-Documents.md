@@ -1,6 +1,6 @@
 ## Tutorial
 
-### 1. Create your sketch class
+1. Create your sketch class
 
 ```.swift
 class MySketch: Sketch {
@@ -10,7 +10,7 @@ class MySketch: Sketch {
 }
 ```
 
-### 2. Display your sketch with SwiftUI View
+2. Display your sketch with SwiftUI View
 
 ```.swift
 struct ContentView: View {
